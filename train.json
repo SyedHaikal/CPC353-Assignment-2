@@ -2,7 +2,7 @@
   {
     "id": "Ses01F_impro01",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro01.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro01.wav",
     "sr": 16000,
     "duration": 133.626,
     "rttm_path": null,
@@ -26743,28 +26743,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro01.npz",
-      "f0_shape": [
-        6682
-      ],
-      "mfcc_shape": [
-        6682,
-        13
-      ],
-      "wavlm_shape": [
-        6681,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_impro02",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro02.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro02.wav",
     "sr": 16000,
     "duration": 220.277,
     "rttm_path": null,
@@ -70833,28 +70817,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro02.npz",
-      "f0_shape": [
-        11014
-      ],
-      "mfcc_shape": [
-        11014,
-        13
-      ],
-      "wavlm_shape": [
-        11013,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_impro03",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro03.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro03.wav",
     "sr": 16000,
     "duration": 131.105,
     "rttm_path": null,
@@ -97091,28 +97059,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro03.npz",
-      "f0_shape": [
-        6556
-      ],
-      "mfcc_shape": [
-        6556,
-        13
-      ],
-      "wavlm_shape": [
-        6555,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_impro04",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro04.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro04.wav",
     "sr": 16000,
     "duration": 222.907,
     "rttm_path": null,
@@ -141709,28 +141661,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro04.npz",
-      "f0_shape": [
-        11146
-      ],
-      "mfcc_shape": [
-        11146,
-        13
-      ],
-      "wavlm_shape": [
-        11417,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_impro05",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro05.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro05.wav",
     "sr": 16000,
     "duration": 228.727,
     "rttm_path": null,
@@ -187491,28 +187427,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro05.npz",
-      "f0_shape": [
-        11437
-      ],
-      "mfcc_shape": [
-        11437,
-        13
-      ],
-      "wavlm_shape": [
-        11700,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_impro06",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro06.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro06.wav",
     "sr": 16000,
     "duration": 332.998,
     "rttm_path": null,
@@ -254125,28 +254045,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro06.npz",
-      "f0_shape": [
-        16650
-      ],
-      "mfcc_shape": [
-        16650,
-        13
-      ],
-      "wavlm_shape": [
-        17070,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_impro07",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_impro07.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_impro07.wav",
     "sr": 16000,
     "duration": 149.394,
     "rttm_path": null,
@@ -284039,28 +283943,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_impro07.npz",
-      "f0_shape": [
-        7470
-      ],
-      "mfcc_shape": [
-        7470,
-        13
-      ],
-      "wavlm_shape": [
-        7642,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script01_1",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script01_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script01_1.wav",
     "sr": 16000,
     "duration": 476.936,
     "rttm_path": null,
@@ -379461,28 +379349,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script01_1.npz",
-      "f0_shape": [
-        23847
-      ],
-      "mfcc_shape": [
-        23847,
-        13
-      ],
-      "wavlm_shape": [
-        24469,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script01_2",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script01_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script01_2.wav",
     "sr": 16000,
     "duration": 162.018,
     "rttm_path": null,
@@ -411899,28 +411771,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script01_2.npz",
-      "f0_shape": [
-        8101
-      ],
-      "mfcc_shape": [
-        8101,
-        13
-      ],
-      "wavlm_shape": [
-        8305,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script01_3",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script01_3.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script01_3.wav",
     "sr": 16000,
     "duration": 474.013,
     "rttm_path": null,
@@ -506737,28 +506593,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script01_3.npz",
-      "f0_shape": [
-        23701
-      ],
-      "mfcc_shape": [
-        23701,
-        13
-      ],
-      "wavlm_shape": [
-        24279,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script02_1",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script02_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script02_1.wav",
     "sr": 16000,
     "duration": 350.254,
     "rttm_path": null,
@@ -576823,28 +576663,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script02_1.npz",
-      "f0_shape": [
-        17513
-      ],
-      "mfcc_shape": [
-        17513,
-        13
-      ],
-      "wavlm_shape": [
-        17959,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script02_2",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script02_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script02_2.wav",
     "sr": 16000,
     "duration": 489.143,
     "rttm_path": null,
@@ -674689,28 +674513,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script02_2.npz",
-      "f0_shape": [
-        24458
-      ],
-      "mfcc_shape": [
-        24458,
-        13
-      ],
-      "wavlm_shape": [
-        25063,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script03_1",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script03_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script03_1.wav",
     "sr": 16000,
     "duration": 314.049,
     "rttm_path": null,
@@ -737535,28 +737343,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script03_1.npz",
-      "f0_shape": [
-        15703
-      ],
-      "mfcc_shape": [
-        15703,
-        13
-      ],
-      "wavlm_shape": [
-        16098,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01F_script03_2",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01F_script03_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01F_script03_2.wav",
     "sr": 16000,
     "duration": 325.183,
     "rttm_path": null,
@@ -802609,28 +802401,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01F_script03_2.npz",
-      "f0_shape": [
-        16260
-      ],
-      "mfcc_shape": [
-        16260,
-        13
-      ],
-      "wavlm_shape": [
-        16688,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro01",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro01.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro01.wav",
     "sr": 16000,
     "duration": 172.758,
     "rttm_path": null,
@@ -837195,28 +836971,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro01.npz",
-      "f0_shape": [
-        8638
-      ],
-      "mfcc_shape": [
-        8638,
-        13
-      ],
-      "wavlm_shape": [
-        8876,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro02",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro02.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro02.wav",
     "sr": 16000,
     "duration": 229.033,
     "rttm_path": null,
@@ -883037,28 +882797,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro02.npz",
-      "f0_shape": [
-        11452
-      ],
-      "mfcc_shape": [
-        11452,
-        13
-      ],
-      "wavlm_shape": [
-        11763,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro03",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro03.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro03.wav",
     "sr": 16000,
     "duration": 161.575,
     "rttm_path": null,
@@ -915387,28 +915131,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro03.npz",
-      "f0_shape": [
-        8079
-      ],
-      "mfcc_shape": [
-        8079,
-        13
-      ],
-      "wavlm_shape": [
-        8283,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro04",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro04.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro04.wav",
     "sr": 16000,
     "duration": 193.236,
     "rttm_path": null,
@@ -954069,28 +953797,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro04.npz",
-      "f0_shape": [
-        9662
-      ],
-      "mfcc_shape": [
-        9662,
-        13
-      ],
-      "wavlm_shape": [
-        9922,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro05",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro05.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro05.wav",
     "sr": 16000,
     "duration": 206.209,
     "rttm_path": null,
@@ -995347,28 +995059,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro05.npz",
-      "f0_shape": [
-        10311
-      ],
-      "mfcc_shape": [
-        10311,
-        13
-      ],
-      "wavlm_shape": [
-        10555,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro06",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro06.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro06.wav",
     "sr": 16000,
     "duration": 253.182,
     "rttm_path": null,
@@ -1046021,28 +1045717,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro06.npz",
-      "f0_shape": [
-        12660
-      ],
-      "mfcc_shape": [
-        12660,
-        13
-      ],
-      "wavlm_shape": [
-        12987,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_impro07",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_impro07.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_impro07.wav",
     "sr": 16000,
     "duration": 212.186,
     "rttm_path": null,
@@ -1088495,28 +1088175,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_impro07.npz",
-      "f0_shape": [
-        10610
-      ],
-      "mfcc_shape": [
-        10610,
-        13
-      ],
-      "wavlm_shape": [
-        10894,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script01_1",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script01_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script01_1.wav",
     "sr": 16000,
     "duration": 471.502,
     "rttm_path": null,
@@ -1182833,28 +1182497,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script01_1.npz",
-      "f0_shape": [
-        23576
-      ],
-      "mfcc_shape": [
-        23576,
-        13
-      ],
-      "wavlm_shape": [
-        24156,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script01_2",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script01_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script01_2.wav",
     "sr": 16000,
     "duration": 181.631,
     "rttm_path": null,
@@ -1219195,28 +1218843,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script01_2.npz",
-      "f0_shape": [
-        9082
-      ],
-      "mfcc_shape": [
-        9082,
-        13
-      ],
-      "wavlm_shape": [
-        9309,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script01_3",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script01_3.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script01_3.wav",
     "sr": 16000,
     "duration": 539.385,
     "rttm_path": null,
@@ -1327109,28 +1326741,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script01_3.npz",
-      "f0_shape": [
-        26970
-      ],
-      "mfcc_shape": [
-        26970,
-        13
-      ],
-      "wavlm_shape": [
-        27657,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script02_1",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script02_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script02_1.wav",
     "sr": 16000,
     "duration": 421.546,
     "rttm_path": null,
@@ -1411455,28 +1411071,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script02_1.npz",
-      "f0_shape": [
-        21078
-      ],
-      "mfcc_shape": [
-        21078,
-        13
-      ],
-      "wavlm_shape": [
-        21626,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script02_2",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script02_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script02_2.wav",
     "sr": 16000,
     "duration": 551.606,
     "rttm_path": null,
@@ -1521813,28 +1521413,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script02_2.npz",
-      "f0_shape": [
-        27581
-      ],
-      "mfcc_shape": [
-        27581,
-        13
-      ],
-      "wavlm_shape": [
-        28253,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script03_1",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script03_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script03_1.wav",
     "sr": 16000,
     "duration": 302.723,
     "rttm_path": null,
@@ -1582395,28 +1581979,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script03_1.npz",
-      "f0_shape": [
-        15137
-      ],
-      "mfcc_shape": [
-        15137,
-        13
-      ],
-      "wavlm_shape": [
-        15498,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses01M_script03_2",
     "session": "Session1",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses01M_script03_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses01M_script03_2.wav",
     "sr": 16000,
     "duration": 340.104,
     "rttm_path": null,
@@ -1650453,28 +1650021,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses01M_script03_2.npz",
-      "f0_shape": [
-        17006
-      ],
-      "mfcc_shape": [
-        17006,
-        13
-      ],
-      "wavlm_shape": [
-        17416,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro01",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro01.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro01.wav",
     "sr": 16000,
     "duration": 215.943,
     "rttm_path": null,
@@ -1693679,28 +1693231,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro01.npz",
-      "f0_shape": [
-        10798
-      ],
-      "mfcc_shape": [
-        10798,
-        13
-      ],
-      "wavlm_shape": [
-        11076,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro02",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro02.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro02.wav",
     "sr": 16000,
     "duration": 212.201,
     "rttm_path": null,
@@ -1736157,28 +1735693,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro02.npz",
-      "f0_shape": [
-        10611
-      ],
-      "mfcc_shape": [
-        10611,
-        13
-      ],
-      "wavlm_shape": [
-        10894,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro03",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro03.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro03.wav",
     "sr": 16000,
     "duration": 250.756,
     "rttm_path": null,
@@ -1786343,28 +1785863,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro03.npz",
-      "f0_shape": [
-        12538
-      ],
-      "mfcc_shape": [
-        12538,
-        13
-      ],
-      "wavlm_shape": [
-        12869,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro04",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro04.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro04.wav",
     "sr": 16000,
     "duration": 289.382,
     "rttm_path": null,
@@ -1844257,28 +1843761,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro04.npz",
-      "f0_shape": [
-        14470
-      ],
-      "mfcc_shape": [
-        14470,
-        13
-      ],
-      "wavlm_shape": [
-        14848,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro05",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro05.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro05.wav",
     "sr": 16000,
     "duration": 276.819,
     "rttm_path": null,
@@ -1899655,28 +1899143,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro05.npz",
-      "f0_shape": [
-        13841
-      ],
-      "mfcc_shape": [
-        13841,
-        13
-      ],
-      "wavlm_shape": [
-        14187,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro06",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro06.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro06.wav",
     "sr": 16000,
     "duration": 221.267,
     "rttm_path": null,
@@ -1943945,28 +1943417,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro06.npz",
-      "f0_shape": [
-        11064
-      ],
-      "mfcc_shape": [
-        11064,
-        13
-      ],
-      "wavlm_shape": [
-        11337,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro07",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro07.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro07.wav",
     "sr": 16000,
     "duration": 204.905,
     "rttm_path": null,
@@ -1984963,28 +1984419,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro07.npz",
-      "f0_shape": [
-        10246
-      ],
-      "mfcc_shape": [
-        10246,
-        13
-      ],
-      "wavlm_shape": [
-        10491,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_impro08",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_impro08.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_impro08.wav",
     "sr": 16000,
     "duration": 207.191,
     "rttm_path": null,
@@ -2026437,28 +2025877,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_impro08.npz",
-      "f0_shape": [
-        10360
-      ],
-      "mfcc_shape": [
-        10360,
-        13
-      ],
-      "wavlm_shape": [
-        10603,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script01_1",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script01_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script01_1.wav",
     "sr": 16000,
     "duration": 356.882,
     "rttm_path": null,
@@ -2097851,28 +2097275,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script01_1.npz",
-      "f0_shape": [
-        17845
-      ],
-      "mfcc_shape": [
-        17845,
-        13
-      ],
-      "wavlm_shape": [
-        18281,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script01_2",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script01_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script01_2.wav",
     "sr": 16000,
     "duration": 125.185,
     "rttm_path": null,
@@ -2122925,28 +2122333,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script01_2.npz",
-      "f0_shape": [
-        6260
-      ],
-      "mfcc_shape": [
-        6260,
-        13
-      ],
-      "wavlm_shape": [
-        6413,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script01_3",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script01_3.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script01_3.wav",
     "sr": 16000,
     "duration": 361.773,
     "rttm_path": null,
@@ -2195315,28 +2194707,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script01_3.npz",
-      "f0_shape": [
-        18089
-      ],
-      "mfcc_shape": [
-        18089,
-        13
-      ],
-      "wavlm_shape": [
-        18520,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script02_1",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script02_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script02_1.wav",
     "sr": 16000,
     "duration": 292.827,
     "rttm_path": null,
@@ -2253917,28 +2253293,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script02_1.npz",
-      "f0_shape": [
-        14642
-      ],
-      "mfcc_shape": [
-        14642,
-        13
-      ],
-      "wavlm_shape": [
-        15016,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script02_2",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script02_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script02_2.wav",
     "sr": 16000,
     "duration": 417.308,
     "rttm_path": null,
@@ -2337415,28 +2336775,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script02_2.npz",
-      "f0_shape": [
-        20866
-      ],
-      "mfcc_shape": [
-        20866,
-        13
-      ],
-      "wavlm_shape": [
-        21371,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script03_1",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script03_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script03_1.wav",
     "sr": 16000,
     "duration": 217.867,
     "rttm_path": null,
@@ -2381025,28 +2380369,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script03_1.npz",
-      "f0_shape": [
-        10894
-      ],
-      "mfcc_shape": [
-        10894,
-        13
-      ],
-      "wavlm_shape": [
-        11171,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02F_script03_2",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02F_script03_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02F_script03_2.wav",
     "sr": 16000,
     "duration": 252.84,
     "rttm_path": null,
@@ -2431627,28 +2430955,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02F_script03_2.npz",
-      "f0_shape": [
-        12643
-      ],
-      "mfcc_shape": [
-        12643,
-        13
-      ],
-      "wavlm_shape": [
-        12971,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro01",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro01.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro01.wav",
     "sr": 16000,
     "duration": 158.914,
     "rttm_path": null,
@@ -2463445,28 +2462757,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro01.npz",
-      "f0_shape": [
-        7946
-      ],
-      "mfcc_shape": [
-        7946,
-        13
-      ],
-      "wavlm_shape": [
-        8153,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro02",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro02.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro02.wav",
     "sr": 16000,
     "duration": 185.806,
     "rttm_path": null,
@@ -2500643,28 +2499939,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro02.npz",
-      "f0_shape": [
-        9291
-      ],
-      "mfcc_shape": [
-        9291,
-        13
-      ],
-      "wavlm_shape": [
-        9513,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro03",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro03.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro03.wav",
     "sr": 16000,
     "duration": 192.094,
     "rttm_path": null,
@@ -2539097,28 +2538377,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro03.npz",
-      "f0_shape": [
-        9605
-      ],
-      "mfcc_shape": [
-        9605,
-        13
-      ],
-      "wavlm_shape": [
-        9866,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro04",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro04.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro04.wav",
     "sr": 16000,
     "duration": 217.985,
     "rttm_path": null,
@@ -2582731,28 +2581995,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro04.npz",
-      "f0_shape": [
-        10900
-      ],
-      "mfcc_shape": [
-        10900,
-        13
-      ],
-      "wavlm_shape": [
-        11176,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro05",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro05.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro05.wav",
     "sr": 16000,
     "duration": 247.174,
     "rttm_path": null,
@@ -2632201,28 +2631449,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro05.npz",
-      "f0_shape": [
-        12359
-      ],
-      "mfcc_shape": [
-        12359,
-        13
-      ],
-      "wavlm_shape": [
-        12647,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro06",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro06.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro06.wav",
     "sr": 16000,
     "duration": 254.589,
     "rttm_path": null,
@@ -2683155,28 +2682387,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro06.npz",
-      "f0_shape": [
-        12730
-      ],
-      "mfcc_shape": [
-        12730,
-        13
-      ],
-      "wavlm_shape": [
-        13057,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro07",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro07.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro07.wav",
     "sr": 16000,
     "duration": 176.86,
     "rttm_path": null,
@@ -2718561,28 +2717777,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro07.npz",
-      "f0_shape": [
-        8844
-      ],
-      "mfcc_shape": [
-        8844,
-        13
-      ],
-      "wavlm_shape": [
-        9076,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_impro08",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_impro08.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_impro08.wav",
     "sr": 16000,
     "duration": 218.935,
     "rttm_path": null,
@@ -2762383,28 +2761583,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_impro08.npz",
-      "f0_shape": [
-        10947
-      ],
-      "mfcc_shape": [
-        10947,
-        13
-      ],
-      "wavlm_shape": [
-        11223,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script01_1",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script01_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script01_1.wav",
     "sr": 16000,
     "duration": 357.706,
     "rttm_path": null,
@@ -2833961,28 +2833145,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script01_1.npz",
-      "f0_shape": [
-        17886
-      ],
-      "mfcc_shape": [
-        17886,
-        13
-      ],
-      "wavlm_shape": [
-        18322,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script01_2",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script01_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script01_2.wav",
     "sr": 16000,
     "duration": 127.028,
     "rttm_path": null,
@@ -2859403,28 +2858571,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script01_2.npz",
-      "f0_shape": [
-        6352
-      ],
-      "mfcc_shape": [
-        6352,
-        13
-      ],
-      "wavlm_shape": [
-        6504,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script01_3",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script01_3.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script01_3.wav",
     "sr": 16000,
     "duration": 391.792,
     "rttm_path": null,
@@ -2937797,28 +2936949,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script01_3.npz",
-      "f0_shape": [
-        19590
-      ],
-      "mfcc_shape": [
-        19590,
-        13
-      ],
-      "wavlm_shape": [
-        20079,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script02_1",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script02_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script02_1.wav",
     "sr": 16000,
     "duration": 317.74,
     "rttm_path": null,
@@ -3001379,28 +3000515,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script02_1.npz",
-      "f0_shape": [
-        15888
-      ],
-      "mfcc_shape": [
-        15888,
-        13
-      ],
-      "wavlm_shape": [
-        16278,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script02_2",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script02_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script02_2.wav",
     "sr": 16000,
     "duration": 415.24,
     "rttm_path": null,
@@ -3084461,28 +3083581,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script02_2.npz",
-      "f0_shape": [
-        20762
-      ],
-      "mfcc_shape": [
-        20762,
-        13
-      ],
-      "wavlm_shape": [
-        21270,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script03_1",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script03_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script03_1.wav",
     "sr": 16000,
     "duration": 214.506,
     "rttm_path": null,
@@ -3127399,28 +3126503,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script03_1.npz",
-      "f0_shape": [
-        10726
-      ],
-      "mfcc_shape": [
-        10726,
-        13
-      ],
-      "wavlm_shape": [
-        11007,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses02M_script03_2",
     "session": "Session2",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses02M_script03_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses02M_script03_2.wav",
     "sr": 16000,
     "duration": 258.226,
     "rttm_path": null,
@@ -3179081,28 +3178169,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses02M_script03_2.npz",
-      "f0_shape": [
-        12912
-      ],
-      "mfcc_shape": [
-        12912,
-        13
-      ],
-      "wavlm_shape": [
-        13234,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro01",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro01.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro01.wav",
     "sr": 16000,
     "duration": 82.436,
     "rttm_path": null,
@@ -3195603,28 +3194675,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro01.npz",
-      "f0_shape": [
-        4122
-      ],
-      "mfcc_shape": [
-        4122,
-        13
-      ],
-      "wavlm_shape": [
-        4234,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro02",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro02.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro02.wav",
     "sr": 16000,
     "duration": 315.197,
     "rttm_path": null,
@@ -3258677,28 +3257733,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro02.npz",
-      "f0_shape": [
-        15760
-      ],
-      "mfcc_shape": [
-        15760,
-        13
-      ],
-      "wavlm_shape": [
-        16154,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro03",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro03.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro03.wav",
     "sr": 16000,
     "duration": 169.785,
     "rttm_path": null,
@@ -3292671,28 +3291711,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro03.npz",
-      "f0_shape": [
-        8490
-      ],
-      "mfcc_shape": [
-        8490,
-        13
-      ],
-      "wavlm_shape": [
-        8683,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro04",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro04.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro04.wav",
     "sr": 16000,
     "duration": 174.317,
     "rttm_path": null,
@@ -3327569,28 +3326593,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro04.npz",
-      "f0_shape": [
-        8716
-      ],
-      "mfcc_shape": [
-        8716,
-        13
-      ],
-      "wavlm_shape": [
-        8952,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro05",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro05.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro05.wav",
     "sr": 16000,
     "duration": 162.596,
     "rttm_path": null,
@@ -3360123,28 +3359131,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro05.npz",
-      "f0_shape": [
-        8130
-      ],
-      "mfcc_shape": [
-        8130,
-        13
-      ],
-      "wavlm_shape": [
-        8333,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro06",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro06.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro06.wav",
     "sr": 16000,
     "duration": 247.028,
     "rttm_path": null,
@@ -3409565,28 +3408557,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro06.npz",
-      "f0_shape": [
-        12352
-      ],
-      "mfcc_shape": [
-        12352,
-        13
-      ],
-      "wavlm_shape": [
-        12640,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro07",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro07.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro07.wav",
     "sr": 16000,
     "duration": 197.064,
     "rttm_path": null,
@@ -3449015,28 +3447991,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro07.npz",
-      "f0_shape": [
-        9854
-      ],
-      "mfcc_shape": [
-        9854,
-        13
-      ],
-      "wavlm_shape": [
-        10108,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_impro08",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_impro08.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_impro08.wav",
     "sr": 16000,
     "duration": 169.91,
     "rttm_path": null,
@@ -3483033,28 +3481993,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_impro08.npz",
-      "f0_shape": [
-        8496
-      ],
-      "mfcc_shape": [
-        8496,
-        13
-      ],
-      "wavlm_shape": [
-        8690,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script01_1",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script01_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script01_1.wav",
     "sr": 16000,
     "duration": 455.795,
     "rttm_path": null,
@@ -3574227,28 +3573171,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script01_1.npz",
-      "f0_shape": [
-        22790
-      ],
-      "mfcc_shape": [
-        22790,
-        13
-      ],
-      "wavlm_shape": [
-        23343,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script01_2",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script01_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script01_2.wav",
     "sr": 16000,
     "duration": 142.258,
     "rttm_path": null,
@@ -3602713,28 +3601641,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script01_2.npz",
-      "f0_shape": [
-        7113
-      ],
-      "mfcc_shape": [
-        7113,
-        13
-      ],
-      "wavlm_shape": [
-        7293,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script01_3",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script01_3.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script01_3.wav",
     "sr": 16000,
     "duration": 420.98,
     "rttm_path": null,
@@ -3686943,28 +3685855,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script01_3.npz",
-      "f0_shape": [
-        21049
-      ],
-      "mfcc_shape": [
-        21050,
-        13
-      ],
-      "wavlm_shape": [
-        21597,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script02_1",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script02_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script02_1.wav",
     "sr": 16000,
     "duration": 364.931,
     "rttm_path": null,
@@ -3759965,28 +3758861,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script02_1.npz",
-      "f0_shape": [
-        18247
-      ],
-      "mfcc_shape": [
-        18247,
-        13
-      ],
-      "wavlm_shape": [
-        18722,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script02_2",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script02_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script02_2.wav",
     "sr": 16000,
     "duration": 447.126,
     "rttm_path": null,
@@ -3849427,28 +3848307,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script02_2.npz",
-      "f0_shape": [
-        22357
-      ],
-      "mfcc_shape": [
-        22357,
-        13
-      ],
-      "wavlm_shape": [
-        22920,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script03_1",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script03_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script03_1.wav",
     "sr": 16000,
     "duration": 238.565,
     "rttm_path": null,
@@ -3897177,28 +3896041,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script03_1.npz",
-      "f0_shape": [
-        11929
-      ],
-      "mfcc_shape": [
-        11929,
-        13
-      ],
-      "wavlm_shape": [
-        12228,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03F_script03_2",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03F_script03_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03F_script03_2.wav",
     "sr": 16000,
     "duration": 332.584,
     "rttm_path": null,
@@ -3963731,28 +3962579,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03F_script03_2.npz",
-      "f0_shape": [
-        16630
-      ],
-      "mfcc_shape": [
-        16630,
-        13
-      ],
-      "wavlm_shape": [
-        17049,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro01",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro01.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro01.wav",
     "sr": 16000,
     "duration": 158.762,
     "rttm_path": null,
@@ -3995521,28 +3994353,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro01.npz",
-      "f0_shape": [
-        7939
-      ],
-      "mfcc_shape": [
-        7939,
-        13
-      ],
-      "wavlm_shape": [
-        8146,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro02",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro02.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro02.wav",
     "sr": 16000,
     "duration": 264.415,
     "rttm_path": null,
@@ -4048439,28 +4047255,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro02.npz",
-      "f0_shape": [
-        13221
-      ],
-      "mfcc_shape": [
-        13221,
-        13
-      ],
-      "wavlm_shape": [
-        13535,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro03",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro03.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro03.wav",
     "sr": 16000,
     "duration": 262.357,
     "rttm_path": null,
@@ -4100945,28 +4099745,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro03.npz",
-      "f0_shape": [
-        13118
-      ],
-      "mfcc_shape": [
-        13118,
-        13
-      ],
-      "wavlm_shape": [
-        13435,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro04",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro04.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro04.wav",
     "sr": 16000,
     "duration": 299.906,
     "rttm_path": null,
@@ -4160963,28 +4159747,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro04.npz",
-      "f0_shape": [
-        14996
-      ],
-      "mfcc_shape": [
-        14996,
-        13
-      ],
-      "wavlm_shape": [
-        15361,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro05a",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro05a.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro05a.wav",
     "sr": 16000,
     "duration": 168.2,
     "rttm_path": null,
@@ -4194637,28 +4193405,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro05a.npz",
-      "f0_shape": [
-        8410
-      ],
-      "mfcc_shape": [
-        8410,
-        13
-      ],
-      "wavlm_shape": [
-        8606,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro05b",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro05b.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro05b.wav",
     "sr": 16000,
     "duration": 243.727,
     "rttm_path": null,
@@ -4243419,28 +4242171,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro05b.npz",
-      "f0_shape": [
-        12187
-      ],
-      "mfcc_shape": [
-        12187,
-        13
-      ],
-      "wavlm_shape": [
-        12479,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro06",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro06.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro06.wav",
     "sr": 16000,
     "duration": 249.109,
     "rttm_path": null,
@@ -4293277,28 +4292013,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro06.npz",
-      "f0_shape": [
-        12456
-      ],
-      "mfcc_shape": [
-        12456,
-        13
-      ],
-      "wavlm_shape": [
-        12789,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro07",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro07.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro07.wav",
     "sr": 16000,
     "duration": 160.313,
     "rttm_path": null,
@@ -4325375,28 +4324095,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro07.npz",
-      "f0_shape": [
-        8016
-      ],
-      "mfcc_shape": [
-        8016,
-        13
-      ],
-      "wavlm_shape": [
-        8222,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro08a",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro08a.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro08a.wav",
     "sr": 16000,
     "duration": 274.919,
     "rttm_path": null,
@@ -4380393,28 +4379097,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro08a.npz",
-      "f0_shape": [
-        13746
-      ],
-      "mfcc_shape": [
-        13746,
-        13
-      ],
-      "wavlm_shape": [
-        14095,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_impro08b",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_impro08b.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_impro08b.wav",
     "sr": 16000,
     "duration": 210.81,
     "rttm_path": null,
@@ -4422591,28 +4421279,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_impro08b.npz",
-      "f0_shape": [
-        10541
-      ],
-      "mfcc_shape": [
-        10541,
-        13
-      ],
-      "wavlm_shape": [
-        10827,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script01_1",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script01_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script01_1.wav",
     "sr": 16000,
     "duration": 424.604,
     "rttm_path": null,
@@ -4507549,28 +4506221,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script01_1.npz",
-      "f0_shape": [
-        21231
-      ],
-      "mfcc_shape": [
-        21231,
-        13
-      ],
-      "wavlm_shape": [
-        21774,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script01_2",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script01_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script01_2.wav",
     "sr": 16000,
     "duration": 174.413,
     "rttm_path": null,
@@ -4542467,28 +4541123,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script01_2.npz",
-      "f0_shape": [
-        8721
-      ],
-      "mfcc_shape": [
-        8721,
-        13
-      ],
-      "wavlm_shape": [
-        8957,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script01_3",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script01_3.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script01_3.wav",
     "sr": 16000,
     "duration": 418.084,
     "rttm_path": null,
@@ -4626121,28 +4624761,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script01_3.npz",
-      "f0_shape": [
-        20905
-      ],
-      "mfcc_shape": [
-        20905,
-        13
-      ],
-      "wavlm_shape": [
-        21408,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script02_1",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script02_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script02_1.wav",
     "sr": 16000,
     "duration": 353.092,
     "rttm_path": null,
@@ -4696775,28 +4695399,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script02_1.npz",
-      "f0_shape": [
-        17655
-      ],
-      "mfcc_shape": [
-        17655,
-        13
-      ],
-      "wavlm_shape": [
-        18097,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script02_2",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script02_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script02_2.wav",
     "sr": 16000,
     "duration": 458.588,
     "rttm_path": null,
@@ -4788529,28 +4787137,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script02_2.npz",
-      "f0_shape": [
-        22930
-      ],
-      "mfcc_shape": [
-        22930,
-        13
-      ],
-      "wavlm_shape": [
-        23527,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script03_1",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script03_1.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script03_1.wav",
     "sr": 16000,
     "duration": 269.297,
     "rttm_path": null,
@@ -4842423,28 +4841015,12 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script03_1.npz",
-      "f0_shape": [
-        13465
-      ],
-      "mfcc_shape": [
-        13465,
-        13
-      ],
-      "wavlm_shape": [
-        13821,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   },
   {
     "id": "Ses03M_script03_2",
     "session": "Session3",
-    "wav_path": "C:\\Data\\cpc353_processed_audio\\train\\Ses03M_script03_2.wav",
+    "wav_path": "C:\\Users\\usedr\\Documents\\Year 3 Sem 1\\CPC353\\Assignment\\processed_audio\\train\\Ses03M_script03_2.wav",
     "sr": 16000,
     "duration": 329.973,
     "rttm_path": null,
@@ -4908453,22 +4907029,6 @@
       0,
       0
     ],
-    "change_times": [],
-    "features": {
-      "npz_path": "C:\\Data\\cpc353_features\\train\\Ses03M_script03_2.npz",
-      "f0_shape": [
-        16499
-      ],
-      "mfcc_shape": [
-        16499,
-        13
-      ],
-      "wavlm_shape": [
-        16922,
-        768
-      ],
-      "wavlm_checkpoint": "microsoft/wavlm-base-plus",
-      "wavlm_layer": -1
-    }
+    "change_times": []
   }
 ]
